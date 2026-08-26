@@ -6,7 +6,7 @@ Built with **MySQL 8.0**, the system incorporates strict Boyce-Codd Normal Form 
 
 ---
 
-## 🛠️ Tech Stack & Key Features
+##  Tech Stack & Key Features
 *   **Database Engine**: MySQL 8.0
 *   **Normalization**: Fully normalized schema adhering to 3NF/BCNF (and 4NF for junction tables) to eliminate data anomalies.
 *   **Programmatic Integrity**: Automated validation checks and structural constraints implemented via triggers.
@@ -16,7 +16,7 @@ Built with **MySQL 8.0**, the system incorporates strict Boyce-Codd Normal Form 
 
 ---
 
-## 🗂️ Relational Schema & ERD
+##  Relational Schema & ERD
 The system is divided into three primary functional domains:
 1.  **Actor Domain**: Manages Organizations, Teams, Coaches, Players, and historical Roster Memberships.
 2.  **Competition Domain**: Tracks Tournaments, Stages, Matches, Maps, Registrations, and Live Standings.
@@ -26,7 +26,7 @@ Refer to the included `ERD.png` for the full entity-relationship model details.
 
 ---
 
-## 📋 File Directory & Setup
+##  File Directory & Setup
 To deploy the database, execute the SQL scripts in the following order:
 1.  **`create.sql`**: Initializes the database and defines tables, primary keys, foreign keys, check constraints, and XOR triggers.
 2.  **`triggers.sql`**: Configures triggers for registration deadlines, coach validation, tournament deletion locks, and prize thresholds.
@@ -41,7 +41,7 @@ To deploy the database, execute the SQL scripts in the following order:
 
 ---
 
-## 🚀 Key Database Design Decisions
+##  Key Database Design Decisions
 
 ### 1. Boyce-Codd Normal Form (BCNF)
 The schema has been meticulously designed to prevent data redundancy and anomalies:
